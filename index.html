@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apology Letter for My Pookie 💙</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* ===== GENERAL RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top, rgba(40,60,120,0.9), rgba(20,15,35,0.95));
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ===== BACKGROUND ANIMATION ===== */
+    .bg-bubbles {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .bg-bubbles span {
+      position: absolute;
+      display: block;
+      width: 20px; height: 20px;
+      background: rgba(100,180,255,0.2);
+      border-radius: 50%;
+      animation: rise 20s linear infinite;
+      bottom: -150px;
+    }
+
+    .bg-bubbles span:nth-child(1){ left:10%; animation-duration: 18s; width:25px; height:25px;}
+    .bg-bubbles span:nth-child(2){ left:20%; animation-duration: 25s; width:30px; height:30px;}
+    .bg-bubbles span:nth-child(3){ left:25%; animation-duration: 20s; }
+    .bg-bubbles span:nth-child(4){ left:40%; animation-duration: 22s; width:35px; height:35px;}
+    .bg-bubbles span:nth-child(5){ left:55%; animation-duration: 27s; width:22px; height:22px;}
+    .bg-bubbles span:nth-child(6){ left:65%; animation-duration: 30s; }
+    .bg-bubbles span:nth-child(7){ left:70%; animation-duration: 19s; width:28px; height:28px;}
+    .bg-bubbles span:nth-child(8){ left:80%; animation-duration: 24s; }
+    .bg-bubbles span:nth-child(9){ left:90%; animation-duration: 26s; width:26px; height:26px;}
+    .bg-bubbles span:nth-child(10){ left:50%; animation-duration: 28s; }
+
+    @keyframes rise {
+      0% { transform: translateY(0) scale(1); opacity: 0; }
+      30% { opacity: 0.4; }
+      100% { transform: translateY(-1000px) scale(1.5); opacity: 0; }
+    }
+
+    /* ===== CARD CONTAINER ===== */
+    .card {
+      background: rgba(50,50,90,0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity:0; transform: scale(0.9);}
+      to {opacity:1; transform: scale(1);}
+    }
+
+    .card h1 {
+      font-size: 2rem;
+      background: linear-gradient(45deg, #66aaff, #cc77ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1.2rem;
+    }
+
+    .letter {
+      font-size: 1rem;
+      line-height: 1.8;
+      min-height: 150px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      padding: 1.2rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .letter:hover {
+      transform: scale(1.02);
+      background: rgba(255,255,255,0.08);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.5rem;
+      border-radius: 8px;
+      background: linear-gradient(45deg, #66aaff, #aa66ff);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(100,100,255,0.4);
+    }
+
+    /* ===== MOBILE ===== */
+    @media(max-width: 600px){
+      .card h1 { font-size: 1.6rem; }
+      .letter { font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background floating bubbles -->
+  <div class="bg-bubbles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Music -->
+  <audio id="bg-music" autoplay loop>
+    <source src="lovestory.mp4" type="audio/mp4">
+  </audio>
+
+  <!-- Main card -->
+  <div class="card">
+    <h1>💙 To My Pookie 💜</h1>
+    <div class="letter">
+      <p>
+        My dearest Pookie,I am so sorry to have made you feel that I was not giving you time or attention that I should have. You are my all, and the last thing is to make you feel unloved. The days have been so hard these days. Your mother-in-law has a tumor, and she was very sick and following his USG-guided aspiration, she became even weaker due to blood loss. There are no other people at home with us; hence, I have been trying to do most of the work and manage my own health problems. In the case of polycythemia, I will have to donate 400 ml of blood tomorrow and 400 ml the following month in order to restore my normalcy.And something out of the way happened yesterday. Due to the rain, I was seated in a restaurant with a friend when a shutter pillar approximately 30 kg and 12 ft in height suddenly slipped and crashed on my forearm. It broke and hurt a great deal, but do not worry much; I am trying to be brave.All this notwithstanding, I have never loved you less for a moment. You are my hiding hole, my smile, and my strength. I was in pain, and it might have been a busy day, but I always love you. Pardon me, pookie, I will adore you forever, whatever befalls me in life.<br> Forever yours, <br> Sharek
+      </p>
+    </div>
+    <a class="btn" onclick="sendLove()">💌 Send Love</a>
+  </div>
+
+  <script>
+    function sendLove(){
+      alert("Sending you all my love, Pookie 💙💜");
+    }
+
+    // Ensure autoplay works on mobile by starting music on first touch
+    document.addEventListener("click", () => {
+      const music = document.getElementById("bg-music");
+      if(music.paused){
+        music.play();
+      }
+    }, { once: true });
+  </script>
+</body>
+</html>
